@@ -1,38 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Review Submitted</title>
+    <meta charset="UTF-8">
 
-<link rel="stylesheet" href="styles/form.css">
-<script src="scripts/review.js" defer></script>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Confirmation page showing successful product review submission and total reviews completed.">
+
+    <meta name="author"
+          content="Jorge Centeno">
+
+    <title>Review Submitted</title>
+
+    <link rel="stylesheet"
+          href="styles/form.css">
+
+    <script src="scripts/review.js" defer></script>
+    <script src="scripts/footer.js" defer></script>
 </head>
 
 <body>
 
 <header>
-    <h1>Thank You!</h1>
+    <h1>Review Submitted</h1>
 </header>
 
 <main class="confirmation">
-    <h2>Your review has been submitted.</h2>
+
+    <h2>Thank You!</h2>
+
+    <p>Your review has been submitted successfully.</p>
 
     <p>
         Reviews Completed:
-        <span id="reviewCount">0</span>
+        <strong id="reviewCount">0</strong>
     </p>
+
 </main>
 
 <footer>
-    <p>&copy; 2026 Your Name | Honduras</p>
-    <p id="lastModified"></p>
-</footer>
 
-<script>
-document.getElementById('lastModified').textContent =
-`Last Modified: ${document.lastModified}`;
-</script>
+    <p>&copy; 2026 Jorge Centeno | Honduras</p>
+
+    <p id="lastModified"></p>
+
+</footer>
 
 </body>
 </html>
